@@ -1,0 +1,32 @@
+{
+  "name": "typescript-basics",
+  "version": "1.0.0",
+  "description": "TypeScript basics learning setup for functions, arrays, and objects",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "demo:functions": "tsx src/functions.ts",
+    "demo:arrays": "tsx src/arrays.ts",
+    "demo:objects": "tsx src/objects.ts",
+    "demo:async": "tsx src/async-demo.ts"
+  },
+  "keywords": [
+    "typescript",
+    "basics",
+    "functions",
+    "arrays",
+    "objects"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "autoprefixer": "^10.5.4",
+    "postcss": "^8.5.26",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
